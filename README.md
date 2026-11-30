@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/shyamjiyadav28/java/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/shyamjiyadav28/java/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/shyamjiyadav28/java/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/shyamjiyadav28/java/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shyamjiyadav28/java/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/shyamjiyadav28/java/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/shyamjiyadav28/java/tree/master/0905-sort-array-by-parity) |
