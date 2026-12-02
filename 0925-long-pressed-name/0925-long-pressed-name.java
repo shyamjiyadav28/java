@@ -11,8 +11,6 @@ class Solution {
                 i++;
                 j++;
             }
-
-            // Long pressed character
             else if (j > 0 && typed.charAt(j) == typed.charAt(j - 1)) {
                 j++;
             }
