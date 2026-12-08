@@ -11,22 +11,24 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        ListNode P= headA;
-        ListNode Q = headB;
-        while(P!=Q){
-           
-    if (P == null) {
-        P= headB;
-    } else {
-        P= P.next;
-    }
-    if (Q == null) {
-        Q= headA;
-    } else {
-        Q = Q.next;
-    }
-}
+        ListNode p= headA;
+        ListNode q= headB;
+        while(p!=q){
+            if(p==null){
+                p= headA;
+            }
+            else{
+                p= p.next;
 
-return P;
-}
+            }
+            if(q==null){
+                q=headB;
+            }
+            else{
+                q = q.next;
+            }
+        }
+        return p;
+        
+    }
 }
