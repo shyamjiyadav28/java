@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/shyamjiyadav28/java/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/shyamjiyadav28/java/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shyamjiyadav28/java/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/shyamjiyadav28/java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/shyamjiyadav28/java/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/shyamjiyadav28/java/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/shyamjiyadav28/java/tree/master/0922-sort-array-by-parity-ii) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shyamjiyadav28/java/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shyamjiyadav28/java/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/shyamjiyadav28/java/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/shyamjiyadav28/java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/shyamjiyadav28/java/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Hash Table
 |  |
@@ -228,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/shyamjiyadav28/java/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/shyamjiyadav28/java/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
