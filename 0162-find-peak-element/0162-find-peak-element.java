@@ -1,14 +1,13 @@
 class Solution {
     public int findPeakElement(int[] nums) {
-        int l = 0, r = nums.length - 1;
-        while (l < r) {
-            int mid = (l + r) / 2;
-            if (nums[mid] > nums[mid + 1]) {
-                r = mid;
-            } else {
-                l = mid + 1;
+        int [] arr = nums.clone();
+        Arrays.sort(arr);
+        int max = arr[arr.length-1];
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]==max){
+                return i;
             }
         }
-        return l;
+        return -1;
     }
 }
