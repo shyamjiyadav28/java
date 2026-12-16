@@ -5,10 +5,11 @@ class Solution {
             if(nums[i]%2==0){
                 int temp = nums[left];
                 nums[left]= nums[i];
-                nums[i] = temp;
-                left++;
+                nums[i]= temp;
+                left ++;
+
             }
-            
+           
         }
         return nums;
         
