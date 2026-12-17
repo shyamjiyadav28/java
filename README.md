@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shyamjiyadav28/java/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/shyamjiyadav28/java/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/shyamjiyadav28/java/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/shyamjiyadav28/java/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shyamjiyadav28/java/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -239,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shyamjiyadav28/java/tree/master/0852-peak-index-in-a-mountain-array) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/shyamjiyadav28/java/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/shyamjiyadav28/java/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
