@@ -15,14 +15,14 @@ public class Solution {
         ListNode q= headB;
         while(p!=q){
             if(p==null){
-                p= headA;
+                p= headB;
             }
             else{
                 p= p.next;
 
             }
             if(q==null){
-                q=headB;
+                q=headA;
             }
             else{
                 q = q.next;
